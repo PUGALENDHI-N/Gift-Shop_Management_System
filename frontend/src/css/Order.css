@@ -1,0 +1,34 @@
+.bg-img{
+    background-image: url('../giftback.jpg');
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+   margin-top: -50px;
+}
+.title-1{
+    text-align: left;
+    padding-top: 200px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+.shop-btn{
+    margin-top: 30px;
+    background-color: white;
+    color: red;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 300px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.shop-btn:hover{
+    background-color: red;
+    color: white;
+    transition: 0.5s;
+}
